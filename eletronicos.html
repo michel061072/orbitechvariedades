@@ -23,10 +23,11 @@
   </a>
 
   <nav id="menu">
-    <a class="" href="index.html">Início</a>
-    <a class="" href="perfumes.html">Perfumes</a>
-    <a class="" href="bones.html">Bonés</a>
-    <a class="" href="hidratantes.html">Hidratantes</a>
+    <a href="index.html">Início</a>
+    <a href="perfumes.html">Perfumes</a>
+    <a href="bones.html">Bonés</a>
+    <a href="hidratantes.html">Hidratantes</a>
+    <a class="ativo" href="eletronicos.html">Eletrônicos</a>
     <a href="#pix">PIX</a>
   </nav>
 
@@ -37,12 +38,11 @@
   </button>
 </header>
 
-
 <section class="hero" id="inicio">
   <div class="hero-texto">
     <p class="tag">Orbitech Variedades</p>
-    <h1>Perfumes, bonés e produtos premium.</h1>
-    <p>Compre pelo site, pague no PIX e envie o comprovante pelo WhatsApp.</p>
+    <h1>Eletrônicos e Acessórios</h1>
+    <p>Fones, câmeras, power banks e acessórios para o seu dia a dia.</p>
     <div class="acoes">
       <a href="#produtos" class="btn principal">Ver produtos</a>
       <a href="https://wa.me/5511952816070" class="btn secundario" target="_blank">WhatsApp</a>
@@ -51,8 +51,8 @@
 
   <div class="hero-card">
     <img src="assets/img/logo.png" alt="Logo Orbitech">
-    <h2>Azul + Cinza</h2>
-    <p>Loja online moderna e responsiva.</p>
+    <h2>Tecnologia</h2>
+    <p>Produtos eletrônicos e acessórios com preço acessível.</p>
   </div>
 </section>
 
@@ -62,20 +62,20 @@
   <div><strong>Mobile first</strong><span>Feito para celular e desktop</span></div>
 </section>
 
-
 <section class="produtos-section" id="produtos">
   <div class="titulo">
     <div>
       <p class="tag">Catálogo</p>
-      <h2>Todos os Produtos</h2>
+      <h2>Eletrônicos e Acessórios</h2>
       <p class="subtitulo">Fones, power bank, acessórios e tecnologia para o dia a dia.</p>
     </div>
 
     <div class="filtros">
-      <a href="index.html" class="btn-categoria ativo">Todos</a>
-      <a href="perfumes.html" class="btn-categoria ">Perfumes</a>
-      <a href="bones.html" class="btn-categoria ">Bonés</a>
-      <a href="hidratantes.html" class="btn-categoria ">Hidratantes</a>
+      <a href="index.html" class="btn-categoria">Todos</a>
+      <a href="perfumes.html" class="btn-categoria">Perfumes</a>
+      <a href="bones.html" class="btn-categoria">Bonés</a>
+      <a href="hidratantes.html" class="btn-categoria">Hidratantes</a>
+      <a href="eletronicos.html" class="btn-categoria ativo">Eletrônicos</a>
     </div>
   </div>
 
@@ -94,7 +94,7 @@
   <div class="pix-box">
     <span>Chave PIX</span>
     <strong>31971009562</strong>
-    <small>Recebedor:Jonatan Robert Dos Reis Lima</small>
+    <small>Recebedor: Jonatan Robert Dos Reis Lima</small>
     <button onclick="copiarPix()">Copiar chave PIX</button>
   </div>
 </section>
@@ -128,6 +128,7 @@
       <input id="clienteTelefone" placeholder="Seu WhatsApp">
       <textarea id="clienteEndereco" placeholder="Endereço ou observação do pedido"></textarea>
     </div>
+
     <button class="finalizar" onclick="finalizarPedido()">Finalizar pedido seguro</button>
   </div>
 </aside>
@@ -147,7 +148,10 @@
   </div>
 </footer>
 
-<script>window.CATEGORIA_PAGINA = "";</script>
+<script>
+  window.CATEGORIA_PAGINA = "Eletrônicos";
+</script>
 <script src="js/script.js"></script>
+
 </body>
 </html>
